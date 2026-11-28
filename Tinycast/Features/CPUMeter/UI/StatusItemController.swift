@@ -85,6 +85,7 @@ final class StatusItemController: NSObject, NSMenuDelegate {
         menu.addItem(.separator())
         addProcessItems(to: menu)
         menu.addItem(item("Open Activity Monitor") { _ in ProcessControl.openActivityMonitor() })
+        menu.addItem(PortsMenu.menuItem(core: core))
         if core.proxmoxCoordinator.hasAddress {
             menu.addItem(item("Proxmox…") { $0.proxmoxCoordinator.showPanel() })
         }

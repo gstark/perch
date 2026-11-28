@@ -49,7 +49,8 @@ so the meter stays in place. `AppCore` tracks the coordinator's count and scan s
 
 ## Menu
 
-Below the process list come **Open Activity Monitor** and, once an address is set in
+Below the process list come **Open Activity Monitor**, the **Listening Ports** submenu (see
+[ports.md](ports.md)) and, once an address is set in
 Settings › Proxmox, **Proxmox…**. See [proxmox.md](proxmox.md). A **Fans** section comes next,
 and the **Startup Disk** section follows it, with a free-space summary and **Disk History…**. See [disk-history.md](disk-history.md).
 

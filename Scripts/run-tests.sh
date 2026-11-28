@@ -336,6 +336,8 @@ run settings-file-test     Tinycast/Features/Settings/Model/*.swift \
                            Tinycast/Platform/AppPaths.swift
 run cpu-meter-test         Tinycast/Features/CPUMeter/Model/*.swift \
                            Tinycast/Features/CPUMeter/Service/FanReader.swift
+run ports-test             Tinycast/Features/Ports/Model/*.swift \
+                           Tinycast/Features/Ports/Service/PortScanner.swift
 run proxmox-test           Tinycast/Features/Proxmox/Model/*.swift
 run process-labels-test    Tinycast/Features/ProcessLabels/Model/*.swift
 run git-watch-test         Tinycast/Features/GitWatch/Model/*.swift \
